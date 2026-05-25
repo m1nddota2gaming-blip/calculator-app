@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    font-family: Arial, sans-serif;
+    color: #263238;
+    background: linear-gradient(135deg, #f8cdda, #1d2b64);
+}
+
+.calculator {
+    width: 100%;
+    max-width: 760px;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #fffaf3;
+    box-shadow: 0 24px 70px rgba(16, 24, 40, 0.32);
+}
+
+.input-panel,
+.action-panel {
+    padding: 32px;
+}
+
+.input-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background: #f6eadf;
+}
+
+.action-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+h1 {
+    margin: 0 0 24px;
+    font-size: 34px;
+    color: #2f3a4a;
+}
+
+.inputs {
+    display: grid;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 2px solid #decfc1;
+    border-radius: 6px;
+    font-size: 16px;
+    outline: none;
+    background: #fffdf8;
+}
+
+input:focus {
+    border-color: #c2410c;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+button {
+    min-height: 46px;
+    border: none;
+    border-radius: 6px;
+    color: #fffaf3;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    background: linear-gradient(135deg, #c2410c, #7f1d1d);
+}
+
+button:hover {
+    filter: brightness(1.08);
+}
+
+.result {
+    min-height: 58px;
+    margin-bottom: 20px;
+    padding: 16px;
+    border-radius: 6px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 700;
+    color: #2f3a4a;
+    background: #e9d8c7;
+}
+
+.result-error {
+    color: #991b1b;
+    background: #ffd9d9;
+}
+
+@media (max-width: 720px) {
+    .calculator {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+    .buttons {
+        grid-template-columns: 1fr;
+    }
+
+    .input-panel,
+    .action-panel {
+        padding: 24px;
+    }
+}
